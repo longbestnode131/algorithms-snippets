@@ -1,0 +1,2 @@
+# algorithms-snippets
+Side project
